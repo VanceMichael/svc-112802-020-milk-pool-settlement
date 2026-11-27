@@ -4,13 +4,15 @@
     "ref": "CP-4",
     "receivedKg": 2290,
     "kind": "签收",
-    "claimRef": "F-b13"
+    "claimRef": "F-b13",
+    "receivedAt": "2026-12-05T09:20+08:00"
   },
   {
     "id": "FA-12",
     "ref": "CP-3",
     "receivedKg": 0,
     "kind": "待复检",
-    "claimRef": "F-b14"
+    "claimRef": "F-b14",
+    "receivedAt": "2026-12-05T09:25+08:00"
   }
 ]
