@@ -23,5 +23,13 @@
     "claimRef": "F-b14",
     "corrects": "FA-12",
     "receivedAt": "2026-12-05T20:25+08:00"
+  },
+  {
+    "id": "FA-14",
+    "ref": "CP-5",
+    "receivedKg": 850,
+    "kind": "签收",
+    "claimRef": "F-b15",
+    "receivedAt": "2026-12-05T19:10:00+08:00"
   }
 ]

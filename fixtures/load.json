@@ -16,5 +16,11 @@
     "supplier": "farm-z",
     "intakeKg": 1700,
     "grade": "standard"
+  },
+  {
+    "id": "LD-11",
+    "supplier": "farm-z",
+    "intakeKg": 850,
+    "grade": "standard"
   }
 ]

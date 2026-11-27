@@ -16,5 +16,13 @@
       "LD-10": 1700
     },
     "separated": true
+  },
+  {
+    "id": "CP-5",
+    "partition": "T8-c",
+    "shares": {
+      "LD-11": 850
+    },
+    "separated": true
   }
 ]

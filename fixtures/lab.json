@@ -52,5 +52,12 @@
     "decision": "不合格",
     "revises": "LR-6",
     "reportedAt": "2026-12-05T18:45+08:00"
+  },
+  {
+    "id": "LR-8",
+    "sampleScope": "混合样",
+    "ref": "CP-5",
+    "takingAt": "2026-12-05T06:45:00+08:00",
+    "decision": "合格"
   }
 ]
