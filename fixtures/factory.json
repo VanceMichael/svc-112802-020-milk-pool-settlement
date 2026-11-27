@@ -14,5 +14,14 @@
     "kind": "待复检",
     "claimRef": "F-b14",
     "receivedAt": "2026-12-05T09:25+08:00"
+  },
+  {
+    "id": "FA-13",
+    "ref": "CP-3",
+    "receivedKg": 0,
+    "kind": "拒收确认",
+    "claimRef": "F-b14",
+    "corrects": "FA-12",
+    "receivedAt": "2026-12-05T20:25+08:00"
   }
 ]

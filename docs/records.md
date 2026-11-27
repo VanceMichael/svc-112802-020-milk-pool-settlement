@@ -8,6 +8,6 @@
 | --- | --- |
 | `load.json` | supplier 是独立牧场，intakeKg 为奶站称重，grade 为合同适用等级 |
 | `compartment.json` | partition 表示物理舱，shares 给出各场交奶进入该舱的重量 |
-| `lab.json` | sampleScope 为源样或混合样，takingAt 是实际取样，decision 是合格、搁置或更正 |
-| `factory.json` | receivedKg 为端点实际接收，claimRef 可引用该签收分段提出复检请求 |
+| `lab.json` | sampleScope 为源样或混合样，takingAt 是实际取样，decision 是合格、搁置或更正。reportedAt 是奶站收到通知的时刻，revises 引用同一取样记录的早先结论。 |
+| `factory.json` | receivedKg 为端点实际接收，claimRef 可引用该签收分段提出复检请求。corrects 引用工厂先前的同一舱回执。 |
 | `contract.json` | perKgCents 是该场通过接收的每千克合同价，advanceCents 为奶站支付的周转款，后者不是最终应付 |
