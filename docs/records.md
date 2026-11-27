@@ -10,3 +10,4 @@
 | `compartment.json` | partition 表示物理舱，shares 给出各场交奶进入该舱的重量 |
 | `lab.json` | sampleScope 为源样或混合样，takingAt 是实际取样，decision 是合格、搁置或更正 |
 | `factory.json` | receivedKg 为端点实际接收，claimRef 可引用该签收分段提出复检请求 |
+| `contract.json` | perKgCents 是该场通过接收的每千克合同价，advanceCents 为奶站支付的周转款，后者不是最终应付 |

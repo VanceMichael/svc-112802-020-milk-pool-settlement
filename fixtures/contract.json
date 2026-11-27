@@ -1,0 +1,20 @@
+[
+  {
+    "id": "MC-5",
+    "supplier": "farm-x",
+    "perKgCents": 480,
+    "advanceCents": 350000
+  },
+  {
+    "id": "MC-6",
+    "supplier": "farm-y",
+    "perKgCents": 420,
+    "advanceCents": 200000
+  },
+  {
+    "id": "MC-7",
+    "supplier": "farm-z",
+    "perKgCents": 435,
+    "advanceCents": 350000
+  }
+]
