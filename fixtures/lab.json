@@ -1,0 +1,38 @@
+[
+  {
+    "id": "LR-1",
+    "sampleScope": "源样",
+    "ref": "LD-8",
+    "takingAt": "2026-12-05T04:40+08:00",
+    "decision": "合格"
+  },
+  {
+    "id": "LR-2",
+    "sampleScope": "混合样",
+    "ref": "CP-3",
+    "takingAt": "2026-12-05T06:10+08:00",
+    "decision": "搁置"
+  },
+  {
+    "id": "LR-3",
+    "sampleScope": "混合样",
+    "ref": "CP-4",
+    "takingAt": "2026-12-05T06:30+08:00",
+    "decision": "合格"
+  },
+  {
+    "id": "LR-5",
+    "sampleScope": "源样",
+    "ref": "LD-9",
+    "takingAt": "2026-12-05T04:51+08:00",
+    "decision": "搁置"
+  },
+  {
+    "id": "LR-4",
+    "sampleScope": "源样",
+    "ref": "LD-9",
+    "takingAt": "2026-12-05T04:51+08:00",
+    "decision": "不合格",
+    "revises": "LR-5"
+  }
+]

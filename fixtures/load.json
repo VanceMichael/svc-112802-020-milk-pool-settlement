@@ -1,0 +1,20 @@
+[
+  {
+    "id": "LD-8",
+    "supplier": "farm-x",
+    "intakeKg": 1750,
+    "grade": "premium"
+  },
+  {
+    "id": "LD-9",
+    "supplier": "farm-y",
+    "intakeKg": 1210,
+    "grade": "standard"
+  },
+  {
+    "id": "LD-10",
+    "supplier": "farm-z",
+    "intakeKg": 1700,
+    "grade": "standard"
+  }
+]

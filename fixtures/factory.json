@@ -1,0 +1,16 @@
+[
+  {
+    "id": "FA-11",
+    "ref": "CP-4",
+    "receivedKg": 2290,
+    "kind": "签收",
+    "claimRef": "F-b13"
+  },
+  {
+    "id": "FA-12",
+    "ref": "CP-3",
+    "receivedKg": 0,
+    "kind": "待复检",
+    "claimRef": "F-b14"
+  }
+]

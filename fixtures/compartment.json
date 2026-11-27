@@ -1,0 +1,20 @@
+[
+  {
+    "id": "CP-3",
+    "partition": "T8-a",
+    "shares": {
+      "LD-8": 1100,
+      "LD-9": 1210
+    },
+    "separated": true
+  },
+  {
+    "id": "CP-4",
+    "partition": "T8-b",
+    "shares": {
+      "LD-8": 650,
+      "LD-10": 1700
+    },
+    "separated": true
+  }
+]
